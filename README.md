@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi, I'm Disha Nagmote 👋
 
-<!--
-**DishaNagmote/DishaNagmote** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Associate SDE-1 | QA Automation | Cloud Validation
 
-Here are some ideas to get you started:
+📍 Bangalore, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I build reliable test automation for APIs and cloud platforms — validating virtual machines, VPC networking, IAM, Kubernetes, and DBaaS services with Python-based frameworks.
+
+## 🛠️ Skills
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-FF6C37?style=for-the-badge&logo=fastapi&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+
+**Python • Pytest • Playwright • REST API • Postman • Jira • Kubernetes**
+
+## 🚀 Featured Project
+
+### [TestPilot-AI](https://github.com/DishaNagmote/TestPilot-AI)
+
+An AI-assisted QA automation project with **17 tests**, showcasing practical test design, API validation, and automation best practices.
+
+👉 Explore it here: https://github.com/DishaNagmote/TestPilot-AI
+
+## 📊 GitHub Stats
+
+![Disha's GitHub stats](https://github-readme-stats.vercel.app/api?username=DishaNagmote&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=DishaNagmote&layout=compact&theme=tokyonight)
+
+## 📫 Connect with Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/disha-nagmote-14625a255/)
+
+- 💼 LinkedIn: https://www.linkedin.com/in/disha-nagmote-14625a255/
+- 📍 Bangalore, India
+
+---
+
+⭐ Thanks for visiting my profile!
