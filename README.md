@@ -18,7 +18,7 @@ Public cloud QA at **Krutrim** across **R1, Staging, Stage-cloud, Preprod, and P
 - Validated **AI models**.
 - Tested **IAM features** including **MFA** and **password policy**.
 - **Kubernetes:** UI testing only.
-- Designed and executed **test cases** covering functional, API, and end-to-end cloud workflows.
+- Designed and executed **test cases** covering functional, **API testing**, and end-to-end cloud workflows; **learning API automation**.
 - Filed **500+ bugs** in total, helping improve platform reliability before release.
 
 ## 🛠️ Skills & Tools
@@ -35,7 +35,7 @@ Public cloud QA at **Krutrim** across **R1, Staging, Stage-cloud, Preprod, and P
 
 **Tools: Python • Postman • Jira • Git • VS Code • Pytest • Playwright**
 
-**Also: C++ • REST API**
+**Also: C++ • REST API testing • API automation (learning)**
 
 **Cloud validation: VM • VPC • Load Balancer • IAM (MFA, Password Policy) • Kubernetes (UI testing) • Networking • Storage • DBaaS • KNS • Fintech • AI Models**
 
