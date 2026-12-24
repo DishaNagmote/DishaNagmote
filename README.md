@@ -4,15 +4,18 @@
 
 📍 Bangalore, India
 
-I build reliable test automation for APIs and cloud platforms. At **Krutrim**, I have validated VM, VPC, load balancer, IAM, Kubernetes, networking, storage, and DBaaS services — filing **500+ bugs, including 38 P0 issues**.
+Public cloud QA at **Krutrim** across **R1, Staging, Stage-cloud, Preprod, and Production** environments, including **fintech validation**. I have validated VM, VPC, load balancer, IAM, networking, storage, and DBaaS services, plus Kubernetes UI testing — filing **500+ bugs, including 38 P0 issues**.
 
 ## 💼 Experience
 
 ### Associate SDE-1 — Krutrim
 
-*QA Automation & Cloud Validation · Bangalore, India*
+*Public Cloud QA & Fintech Validation · Bangalore, India*
 
-- Validated cloud services across **VM, VPC, load balancer (LB), IAM, Kubernetes (K8s), networking, storage, and DBaaS**.
+- Performed **public cloud QA** across **R1, Staging, Stage-cloud, Preprod, and Production** environments, including **fintech validation**.
+- Validated cloud services across **VM, VPC, load balancer (LB), IAM, networking, storage, and DBaaS**.
+- Tested **IAM features** including **MFA** and **password policy**.
+- **Kubernetes:** UI testing only.
 - Designed and executed **test cases** covering functional, API, and end-to-end cloud workflows.
 - Filed **500+ bugs** in total, including **38 P0 (critical-priority)** issues, helping improve platform reliability before release.
 
@@ -29,7 +32,9 @@ I build reliable test automation for APIs and cloud platforms. At **Krutrim**, I
 
 **Python • C++ • Pytest • Playwright • REST API • Postman • Jira**
 
-**Cloud validation: VM • VPC • Load Balancer • IAM • Kubernetes • Networking • Storage • DBaaS**
+**Cloud validation: VM • VPC • Load Balancer • IAM (MFA, Password Policy) • Kubernetes (UI testing) • Networking • Storage • DBaaS • Fintech**
+
+**Environments: R1 • Staging • Stage-cloud • Preprod • Production**
 
 ## 🚀 Featured Projects
 
