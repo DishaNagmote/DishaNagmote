@@ -1,10 +1,20 @@
 # Hi, I'm Disha Nagmote 👋
 
-### Associate SDE-1 | QA Automation | Cloud Validation
+### Associate SDE-1 at Krutrim | QA Automation | Cloud Validation
 
 📍 Bangalore, India
 
-I build reliable test automation for APIs and cloud platforms — validating virtual machines, VPC networking, IAM, Kubernetes, and DBaaS services with Python-based frameworks.
+I build reliable test automation for APIs and cloud platforms. At **Krutrim**, I have validated VM, VPC, load balancer, IAM, Kubernetes, networking, storage, and DBaaS services — filing **500+ bugs, including 38 P0 issues**.
+
+## 💼 Experience
+
+### Associate SDE-1 — Krutrim
+
+*QA Automation & Cloud Validation · Bangalore, India*
+
+- Validated cloud services across **VM, VPC, load balancer (LB), IAM, Kubernetes (K8s), networking, storage, and DBaaS**.
+- Designed and executed **test cases** covering functional, API, and end-to-end cloud workflows.
+- Filed **500+ bugs** in total, including **38 P0 (critical-priority)** issues, helping improve platform reliability before release.
 
 ## 🛠️ Skills
 
@@ -17,7 +27,9 @@ I build reliable test automation for APIs and cloud platforms — validating vir
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-**Python • C++ • Pytest • Playwright • REST API • Postman • Jira • Kubernetes**
+**Python • C++ • Pytest • Playwright • REST API • Postman • Jira**
+
+**Cloud validation: VM • VPC • Load Balancer • IAM • Kubernetes • Networking • Storage • DBaaS**
 
 ## 🚀 Featured Projects
 
@@ -43,6 +55,7 @@ A self-built, mock-cloud security scanner with **46 tests**. It simulates AWS-st
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/disha-nagmote-14625a255/)
 
+- 🌐 Portfolio: https://dishanagmote.github.io
 - 💼 LinkedIn: https://www.linkedin.com/in/disha-nagmote-14625a255/
 - 📍 Bangalore, India
 
