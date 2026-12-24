@@ -4,7 +4,7 @@
 
 📍 Bangalore, India
 
-Public cloud QA at **Krutrim** across **R1, Staging, Stage-cloud, Preprod, and Production** environments, including **fintech validation**. I have validated VM, VPC, load balancer, IAM, networking, storage, and DBaaS services, plus Kubernetes UI testing — filing **500+ bugs, including 38 P0 issues**.
+Public cloud QA at **Krutrim** across **R1, Staging, Stage-cloud, Preprod, and Production** environments, including **fintech validation**. I have validated VM, VPC, load balancer, IAM, networking, storage, and DBaaS services, plus Kubernetes UI testing — filing **500+ bugs**.
 
 ## 💼 Experience
 
@@ -17,7 +17,7 @@ Public cloud QA at **Krutrim** across **R1, Staging, Stage-cloud, Preprod, and P
 - Tested **IAM features** including **MFA** and **password policy**.
 - **Kubernetes:** UI testing only.
 - Designed and executed **test cases** covering functional, API, and end-to-end cloud workflows.
-- Filed **500+ bugs** in total, including **38 P0 (critical-priority)** issues, helping improve platform reliability before release.
+- Filed **500+ bugs** in total, helping improve platform reliability before release.
 
 ## 🛠️ Skills
 
