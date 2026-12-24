@@ -18,13 +18,19 @@ I build reliable test automation for APIs and cloud platforms — validating vir
 
 **Python • Pytest • Playwright • REST API • Postman • Jira • Kubernetes**
 
-## 🚀 Featured Project
+## 🚀 Featured Projects
 
 ### [TestPilot-AI](https://github.com/DishaNagmote/TestPilot-AI)
 
 An AI-assisted QA automation project with **17 tests**, showcasing practical test design, API validation, and automation best practices.
 
 👉 Explore it here: https://github.com/DishaNagmote/TestPilot-AI
+
+### [CloudGuard-AI](https://github.com/DishaNagmote/CloudGuard-AI)
+
+A self-built, mock-cloud security scanner with **46 tests**. It simulates AWS-style checks (S3, IAM, EC2, VPC) against a local mock API — no real AWS resources are used — and generates severity-based findings and reports.
+
+👉 Explore it here: https://github.com/DishaNagmote/CloudGuard-AI
 
 ## 📊 GitHub Stats
 
