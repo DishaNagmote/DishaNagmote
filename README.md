@@ -10,16 +10,16 @@ Cloud platform validation at **Krutrim**, along with fintech validation. Experie
 
 ### Associate SDE-1 — Krutrim
 
-*Public Cloud QA & Fintech Validation · Bangalore, India*
+*Public Cloud & Fintech Validation · Bangalore, India*
 
-- Performed **public cloud QA** across **R1, Staging, Stage-cloud, Preprod, and Production** environments.
-- Performed **fintech validation** across **fintech staging, stage-cloudx, and cloudx** environments.
-- Validated cloud services across **VM, VPC, load balancer (LB), IAM, networking, storage, DBaaS, and KNS**.
-- Validated **AI models**.
-- Tested **IAM features** including **MFA** and **password policy**.
-- **Kubernetes:** UI testing only.
-- Designed and executed **test cases** covering functional, **API testing**, and end-to-end cloud workflows; **learning API automation**.
-- Filed **500+ bugs** in total, helping improve platform reliability before release.
+- Worked on **public cloud and fintech validation** at Krutrim.
+- Validated cloud services including **VM, VPC, Load Balancer, IAM, Networking, Storage, DBaaS, and KNS**.
+- Performed **AI model validation**.
+- Validated **IAM features**, including MFA and password policies.
+- Performed **Kubernetes UI testing**.
+- Designed and executed **test cases** for functional, API, and end-to-end workflows.
+- Currently learning **API automation**.
+- Identified and tracked **600+ bugs** using Jira, contributing to platform quality and reliability.
 
 ## 🛠️ Skills & Tools
 
