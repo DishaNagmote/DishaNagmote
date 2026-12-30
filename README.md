@@ -4,7 +4,7 @@
 
 📍 Bangalore, India
 
-Public cloud QA at **Krutrim** across **R1, Staging, Stage-cloud, Preprod, and Production** environments, plus **fintech validation** across **fintech staging, stage-cloudx, and cloudx**. I have validated VM, VPC, load balancer, IAM, networking, storage, DBaaS, KNS, and AI models, plus Kubernetes UI testing — filing **500+ bugs**.
+Cloud platform validation at **Krutrim**, along with fintech validation. Experienced in **VM, VPC, Load Balancer, IAM, Networking, Storage, DBaaS, KNS, AI Models, and Kubernetes UI testing**, with **600+ bugs identified and tracked**.
 
 ## 💼 Experience
 
